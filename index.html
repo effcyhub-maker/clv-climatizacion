@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLV Climatización</title>
+<meta name="claude:search" content="Sitio web premium de una empresa de climatización: venta de aires acondicionados split llave en mano (Samsung, LG, Daikin, Mitsubishi Electric), instalación, pre-instalación, limpieza y mantenimiento en CABA y Zona Norte. Tiene tienda con pedido por WhatsApp, precios de referencia, calculadora de frigorías y formulario de visita. Estética tipo Apple: fotos grandes de casas modernas, botones redondeados, fondo blanco y negro.">
+<meta name="description" content="Aires acondicionados llave en mano: te vendemos el equipo, lo llevamos y lo instalamos. Instalación, limpieza y mantenimiento en CABA y Zona Norte. Factura y cuotas.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="CLV Climatización">
+<meta property="og:description" content="Aires acondicionados llave en mano: equipo + instalación. CABA y Zona Norte.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%231d1d1f'/%3E%3Cpath d='M10 15h20M10 20h14M10 25h20' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#000000);--tile:light-dark(#f5f5f7,#161617);--ink:light-dark(#1d1d1f,#f5f5f7);--soft:light-dark(#6e6e73,#a1a1a6);
+--line:light-dark(#d2d2d7,#333336);--blue:#0071e3;--blueh:#0077ed;--link:light-dark(#0066cc,#2997ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;letter-spacing:-.01em}
+h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,sans-serif;margin:0;letter-spacing:-.025em}
+h1{font-size:clamp(40px,6.4vw,80px);font-weight:700;line-height:1.04}
+h2{font-size:clamp(32px,4.8vw,56px);font-weight:700;line-height:1.07}
+h3{font-size:clamp(21px,2vw,24px);font-weight:600;line-height:1.15}
+p{margin:0}
+a{color:var(--link);text-decoration:none}
+img{max-width:100%;display:block}
+.band{padding:clamp(72px,10vw,140px) max(5vw,18px)}
+.wrap{max-width:1180px;margin:auto}
+.c{text-align:center}
+.sub{font-size:clamp(19px,2vw,24px);line-height:1.35;color:var(--soft);font-weight:500;max-width:34em;margin:16px auto 0}
+.eyebrow{font-size:clamp(17px,1.6vw,21px);font-weight:600;color:var(--soft);margin-bottom:8px}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:12px 24px;border-radius:980px;font:500 17px/1 -apple-system,BlinkMacSystemFont,Inter,sans-serif;border:0;cursor:pointer;transition:background .2s,transform .2s;text-decoration:none;letter-spacing:-.01em}
+.pill.b{background:var(--blue);color:#fff}.pill.b:hover{background:var(--blueh)}
+.pill.o{background:transparent;color:var(--link);box-shadow:inset 0 0 0 1.5px currentColor}
+.pill.w{background:#fff;color:#1d1d1f}.pill.w:hover{background:#e8e8ed}
+.pill.k{background:var(--ink);color:var(--bg)}
+.pill.s{min-height:38px;padding:8px 18px;font-size:15px}
+.pill:active{transform:scale(.97)}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+.more{font-size:17px;color:var(--link)}.more::after{content:" ›"}
+:focus-visible{outline:3px solid #0071e3a0;outline-offset:3px;border-radius:12px}
+
+/* nav */
+header{position:sticky;top:0;z-index:30;background:light-dark(#fbfbfdcc,#161617cc);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid light-dark(#0000001a,#ffffff1a)}
+nav{max-width:1180px;margin:auto;display:flex;align-items:center;gap:28px;height:52px;padding:0 max(5vw,18px)}
+.logo{display:flex;align-items:center;gap:9px;color:var(--ink);font-weight:700;font-size:18px;letter-spacing:.06em}
+.logo small{font-weight:500;letter-spacing:.02em;color:var(--soft);font-size:13px}
+nav ul{display:flex;gap:26px;list-style:none;margin:0 0 0 auto;padding:0}
+nav ul a{color:var(--ink);opacity:.8;font-size:13.5px}
+nav ul a:hover{opacity:1}
+@media(max-width:900px){nav ul{display:none}nav .pill{margin-left:auto}}
+
+/* hero */
+.hero{position:relative;min-height:min(92svh,900px);display:flex;align-items:flex-start;justify-content:center;color:#fff;overflow:hidden;background:#111}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 55% at 50% 32%,#000000a6 0%,#00000059 60%,#00000000 100%),linear-gradient(180deg,#00000080 0%,#00000026 55%,#00000073 100%);z-index:1}
+.hero h1,.hero .sub{text-shadow:0 2px 24px #0008}
+.hero .in{position:relative;z-index:2;text-align:center;padding:clamp(70px,11vw,130px) max(5vw,18px) 40px;max-width:980px}
+.hero .sub{color:#e8e8ed}
+.hero .pill.o{color:#fff}
+@media(max-width:620px){.hero{min-height:88svh}.hero img{object-position:42% 60%}.hero .in{padding-top:56px}.hero .ctas{flex-direction:column;align-items:stretch;max-width:320px;margin-inline:auto}.badges span{font-size:13px;padding:6px 12px}.band{padding-block:64px}.price,.card,.why div{padding:26px 22px}.sub{font-size:18px}}
+.badges{position:absolute;z-index:2;left:0;right:0;bottom:22px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:0 16px}
+.badges span{background:#ffffff26;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #ffffff33;color:#fff;font-size:14px;font-weight:500;padding:8px 16px;border-radius:980px}
+
+/* product hero */
+.dark{background:#000;color:#f5f5f7}
+.dark .sub,.dark .eyebrow{color:#a1a1a6}
+.dark a.more{color:#2997ff}
+.vitrina{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:52px}
+.vitrina figure{margin:0;background:#fff;border-radius:28px;padding:clamp(18px,3vw,34px) clamp(14px,2vw,26px) 18px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;aspect-ratio:4/3}
+.vitrina img{width:100%;height:100%;object-fit:contain;min-height:0;flex:1}
+.vitrina figcaption{color:#1d1d1f;font-weight:600;font-size:15px}
+@media(max-width:760px){.vitrina{grid-template-columns:minmax(0,1fr)}.vitrina figure{aspect-ratio:auto;height:210px}.vitrina figure:nth-child(n+2){display:none}}
+.how{list-style:none;padding:0;margin:44px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:900px;counter-reset:h}
+.how li{background:#1d1d1f;border-radius:20px;padding:20px 18px;text-align:left;counter-increment:h}
+.how li::before{content:counter(h);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#2997ff;color:#000;font-weight:700;font-size:14px;margin-bottom:10px}
+.how b{display:block;font-size:19px}
+.how span{color:#a1a1a6;font-size:15px}
+@media(max-width:640px){.how{grid-template-columns:minmax(0,1fr)}.how li{display:grid;grid-template-columns:40px minmax(0,1fr);align-items:center;padding:14px 16px}.how li::before{margin:0;grid-row:span 2}}
+.filt{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+.filt button{min-height:40px;padding:8px 18px;border-radius:980px;border:0;background:var(--tile);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.burger{display:none;width:44px;height:44px;border:0;background:none;cursor:pointer;position:relative;margin-right:-10px}
+.burger span{position:absolute;left:13px;right:13px;height:1.5px;background:var(--ink);transition:transform .25s}
+.burger span:first-child{top:18px}.burger span:last-child{top:25px}
+.burger[aria-expanded=true] span:first-child{transform:translateY(3.5px) rotate(45deg)}
+.burger[aria-expanded=true] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+.mnav{display:none}
+@media(max-width:900px){.burger{display:block}nav .pill{margin-left:auto}
+ .mnav{display:grid;max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 max(5vw,18px)}
+ .mnav.open{max-height:80vh;padding-bottom:18px}
+ .mnav a{color:var(--ink);font-size:24px;font-weight:600;padding:10px 0;letter-spacing:-.02em}}
+.brands{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;margin-top:44px;color:#86868b;font-weight:600;font-size:clamp(17px,2vw,22px);letter-spacing:.02em}
+
+/* shop */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+@media(max-width:1000px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.tiles{grid-template-columns:minmax(0,1fr);gap:14px}}
+.tile{background:var(--tile);border-radius:28px;overflow:hidden;display:flex;flex-direction:column}
+.tile .ph{aspect-ratio:16/10;background:#fff;overflow:hidden;position:relative;padding:22px 20px;margin:10px 10px 0;border-radius:20px}
+.tile .ph img{width:100%;height:100%;object-fit:contain}
+.tile .tag{position:absolute;top:12px;left:12px;background:#1d1d1f;color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:980px}
+@media(max-width:620px){.tile .ph{aspect-ratio:2/1}.tile .tx{padding:18px 18px 22px}}
+.tile .tx{padding:26px clamp(20px,3vw,34px) 30px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tile .brand{font-size:14px;font-weight:600;color:#bf4800}
+.tile p{color:var(--soft)}
+.caps{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.caps button{min-height:40px;padding:6px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.caps button[aria-pressed=true]{border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}
+.pr{margin-top:auto;padding-top:14px;font-size:15px;color:var(--soft)}
+.pr b{display:block;color:var(--ink);font-size:19px;font-weight:600}
+.act{display:flex;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap}
+.qty{display:flex;align-items:center;background:var(--bg);border-radius:980px;border:1px solid var(--line)}
+.qty button{width:42px;height:42px;border:0;background:none;color:var(--ink);font-size:20px;cursor:pointer;border-radius:980px}
+.qty output{min-width:22px;text-align:center;font-weight:600}
+.others{background:var(--tile);border-radius:28px;padding:30px clamp(20px,3vw,34px);margin-top:20px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+.fine{font-size:13px;color:var(--soft);margin-top:18px}
+
+/* prices */
+.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:56px}
+@media(max-width:900px){.prices{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.prices{grid-template-columns:minmax(0,1fr)}}
+.price{background:var(--bg);border-radius:28px;padding:32px 30px;display:flex;flex-direction:column;gap:8px}
+.price .n{font-size:clamp(34px,4vw,44px);font-weight:700;letter-spacing:-.03em;line-height:1.1}
+.price p{color:var(--soft);font-size:15.5px}
+.price.hl{background:var(--blue);color:#fff}.price.hl p{color:#ffffffcc}
+.gray{background:var(--tile)}
+
+/* photo band */
+.photo{position:relative;min-height:min(86svh,820px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#222}
+.photo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000000d9 0%,#00000080 45%,#00000000 75%);z-index:1}
+.photo .in{position:relative;z-index:2;width:100%}
+.photo .sub{color:#e8e8ed;margin-left:0}
+.steps4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:40px;border-top:1px solid #ffffff40;padding-top:26px}
+@media(max-width:760px){.steps4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.steps4 b{display:block;font-size:17px;margin-bottom:4px}
+.steps4 span{color:#d2d2d7;font-size:15px}
+
+/* calc */
+.calc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:20px;margin-top:56px}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
+.cin,.cout{background:var(--tile);border-radius:28px;padding:clamp(24px,3.5vw,40px)}
+.cin{display:grid;gap:28px}
+.cout{display:flex;flex-direction:column;gap:20px;justify-content:space-between;background:#000;color:#f5f5f7}
+.row label{display:flex;justify-content:space-between;font-weight:600;margin-bottom:10px}
+.row output{color:var(--blue)}
+input[type=range]{width:100%;accent-color:var(--blue);height:30px}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--bg);padding:4px;border-radius:14px;gap:4px}
+.seg button{min-height:44px;border:0;border-radius:10px;background:transparent;color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.res{font-size:clamp(60px,8vw,96px);font-weight:700;letter-spacing:-.04em;line-height:1}
+.res small{font-size:21px;font-weight:500;color:#a1a1a6;letter-spacing:0;margin-left:8px}
+.eq{font-size:21px;font-weight:600;color:#2997ff}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:56px}
+@media(max-width:860px){.why{grid-template-columns:minmax(0,1fr)}}
+.why div{background:var(--bg);border-radius:28px;padding:32px 30px}
+.why svg{color:var(--blue);margin-bottom:18px}
+.why p{color:var(--soft);margin-top:8px}
+
+/* zones + pay */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:56px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--tile);border-radius:28px;padding:34px 32px}
+.card ul{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.card li{background:var(--bg);border-radius:980px;padding:7px 15px;font-size:15px}
+.paylist{display:grid;gap:0;margin-top:14px}
+.paylist div{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.paylist span{color:var(--soft);text-align:right}
+
+/* form */
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;max-width:760px;margin:48px auto 0}
+form .full{grid-column:1/-1}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
+.fl{display:grid;gap:6px;font-size:14px;font-weight:500;color:var(--soft)}
+input:not([type=range]),select,textarea{font:17px Inter,sans-serif;padding:14px 16px;min-height:54px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 4px #0071e333}
+#msg{text-align:center;color:var(--soft)}
+
+/* faq */
+.faq{max-width:860px;margin:48px auto 0}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-size:clamp(19px,2vw,22px);font-weight:600;padding:24px 44px 24px 0;position:relative;letter-spacing:-.02em}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:18px;font-size:30px;font-weight:300;color:var(--soft);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--soft);padding:0 0 24px;max-width:64ch}
+
+footer{background:var(--tile);color:var(--soft);font-size:13px;padding:40px max(5vw,18px) 110px}
+footer .wrap{display:grid;gap:18px}
+.fcols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+@media(max-width:760px){.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fcols b{display:block;color:var(--ink);font-weight:600;margin-bottom:6px}
+
+/* cart + fab */
+.cart{position:fixed;left:50%;transform:translateX(-50%) translateY(140%);bottom:18px;z-index:40;width:min(640px,calc(100% - 104px));background:light-dark(#1d1d1fee,#f5f5f7ee);color:light-dark(#f5f5f7,#1d1d1f);backdrop-filter:blur(20px);border-radius:22px;display:flex;align-items:center;gap:12px;padding:10px 10px 10px 20px;box-shadow:0 12px 40px #0004;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.cart.on{transform:translateX(-50%) translateY(0)}
+.cart .sum{flex:1;font-size:14px;line-height:1.35;overflow:hidden}
+.cart .sum b{display:block;font-size:15px}
+.cart .sum span{opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.cart .x{background:none;border:0;color:inherit;opacity:.7;font:500 14px Inter,sans-serif;cursor:pointer;min-height:44px}
+@media(max-width:560px){.cart{left:12px;transform:translateY(140%);width:calc(100% - 96px)}.cart.on{transform:none}.cart .x{display:none}}
+.fab{position:fixed;right:18px;bottom:18px;z-index:41;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px #0004}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+<nav aria-label="Principal">
+  <a class="logo" href="#inicio" aria-label="CLV Climatización, inicio">
+    <svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="currentColor"/><path d="M10 15h20M10 20h14M10 25h20" stroke="var(--bg)" stroke-width="3" stroke-linecap="round"/></svg>
+    CLV <small>Climatización</small>
+  </a>
+  <ul>
+    <li><a href="#equipos">Equipos</a></li>
+    <li><a href="#precios">Precios</a></li>
+    <li><a href="#calculadora">Calculadora</a></li>
+    <li><a href="#servicio">Servicio</a></li>
+    <li><a href="#zonas">Zonas</a></li>
+    <li><a href="#preguntas">Ayuda</a></li>
+  </ul>
+  <a class="pill b s js-wa" href="#visita">Contacto</a>
+  <button class="burger" id="menuBtn" type="button" aria-label="Menú" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button>
+</nav>
+<div class="mnav" id="mnav">
+  <a href="#equipos">Equipos</a><a href="#precios">Precios</a><a href="#calculadora">Calculadora</a><a href="#servicio">Servicio</a><a href="#zonas">Zonas</a><a href="#visita">Contacto</a><a href="#preguntas">Ayuda</a>
+</div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <img src="img/casa-lago.jpg" alt="Living moderno con ventanales abiertos a un jardín frente al agua" fetchpriority="high">
+  <div class="in">
+    <h1>El clima ideal.<br>Para tu casa.</h1>
+    <p class="sub">Te vendemos el equipo, lo llevamos y lo instalamos. Splits de primeras marcas, instalación impecable y mantenimiento, en CABA y Zona Norte.</p>
+    <div class="ctas">
+      <a class="pill b" href="#equipos">Ver equipos</a>
+      <a class="pill o js-wa" href="#visita">Coordinar visita</a>
+    </div>
+  </div>
+  <div class="badges"><span>Llave en mano</span><span>Garantía escrita</span><span>Factura</span><span>Cuotas con tarjeta</span></div>
+</section>
+
+<section class="band dark c">
+  <div class="wrap">
+    <div class="eyebrow">Equipos llave en mano</div>
+    <h2>Primeras marcas.<br>Un solo responsable.</h2>
+    <p class="sub">Elegís el equipo y nosotros nos ocupamos de todo: lo conseguimos, lo llevamos a tu casa y lo dejamos funcionando. Sin vueltas por casas de electrodomésticos.</p>
+    <div class="vitrina">
+      <figure><img src="img/equipos/lg-artcool.jpg" alt="Split LG Artcool negro espejado"><figcaption>LG Artcool</figcaption></figure>
+      <figure><img src="img/equipos/samsung-digital-inverter.jpg" alt="Split Samsung Digital Inverter blanco"><figcaption>Samsung Digital Inverter</figcaption></figure>
+      <figure><img src="img/equipos/daikin-inverter.jpg" alt="Split Daikin Inverter blanco"><figcaption>Daikin Inverter</figcaption></figure>
+    </div>
+    <ol class="how">
+      <li><b>Elegís</b><span>el equipo en la web o te asesoramos</span></li>
+      <li><b>Cotizamos</b><span>equipo + instalación, precio cerrado</span></li>
+      <li><b>Instalamos</b><span>y lo dejamos funcionando</span></li>
+    </ol>
+    <div class="brands"><span>Samsung</span><span>LG</span><span>Daikin</span><span>BGH</span><span>Midea</span><span>Surrey</span></div>
+  </div>
+</section>
+
+<section class="band" id="equipos">
+  <div class="wrap">
+    <div class="c">
+      <h2>Elegí tu equipo.</h2>
+      <p class="sub">Armá tu pedido y te enviamos la cotización por WhatsApp en el día, con equipo e instalación incluidos.</p>
+    </div>
+    <div class="filt" id="filt" role="group" aria-label="Filtrar equipos">
+      <button type="button" data-f="all" aria-pressed="true">Todos</button>
+      <button type="button" data-f="split" aria-pressed="false">Split para casa</button>
+      <button type="button" data-f="com" aria-pressed="false">Comercial</button>
+    </div>
+    <div class="tiles" id="tiles"></div>
+    <div class="others">
+      <div><h3>¿Buscás otra marca o modelo?</h3><p style="color:var(--soft);margin-top:6px">BGH, Midea, Surrey, Philco, Hisense y más. Te conseguimos el equipo que quieras.</p></div>
+      <a class="pill k js-wa" href="#visita">Consultar</a>
+    </div>
+    <p class="fine c">Fotos y modelos de muestra. Marca, modelo y precio del equipo según disponibilidad al momento de la cotización.</p>
+  </div>
+</section>
+
+<section class="band gray" id="precios">
+  <div class="wrap">
+    <div class="c">
+      <h2>Precios claros.</h2>
+      <p class="sub">Sabés cuánto pagás antes de empezar. Valores de referencia de mano de obra.</p>
+    </div>
+    <div class="prices">
+      <div class="price hl"><h3>Instalación de split</h3><div class="n">$350.000</div><p>Equipos de hasta 3.500 frigorías. Materiales incluidos y hasta 3 metros de cañería, como indica la garantía del fabricante.</p></div>
+      <div class="price"><h3>Pre-instalación</h3><div class="n">$250.000</div><p>Mano de obra, recorrido de hasta 5 metros. Ideal para obras y remodelaciones.</p></div>
+      <div class="price"><h3>Limpieza de split</h3><div class="n">$100.000</div><p>Equipos de hasta 3.500 frigorías. Unidad interior y exterior.</p></div>
+      <div class="price"><h3>Limpieza de split</h3><div class="n">$120.000</div><p>Equipos de 3.500 a 6.000 frigorías. Unidad interior y exterior.</p></div>
+      <div class="price"><h3>Mantenimiento</h3><div class="n">$110.000</div><p>Revisión preventiva del equipo, controles y ajustes.</p></div>
+      <div class="price"><h3>Equipos de más potencia</h3><div class="n" style="font-size:30px">A cotizar</div><p>Splits de más de 3.500 frigorías, piso-techo y cassette. Metros adicionales y trabajos en altura.</p></div>
+    </div>
+    <p class="fine c">Viáticos aparte, según la zona. Precios de referencia vigentes a diciembre de 2026.</p>
+  </div>
+</section>
+
+<section class="photo" id="servicio">
+  <img src="img/living-madera.jpg" alt="Interior moderno con revestimiento de listones de madera y cocina de diseño" loading="lazy">
+  <div class="band in">
+    <div class="wrap">
+      <div class="eyebrow" style="color:#d2d2d7">Nuestro protocolo</div>
+      <h2>Tu casa queda<br>como la encontramos.</h2>
+      <p class="sub">Trabajamos en casas habitadas, en obra y en barrios cerrados con el mismo estándar.</p>
+      <div class="steps4">
+        <div><b>Ingreso coordinado</b><span>Enviamos los datos del equipo de trabajo a la guardia del barrio.</span></div>
+        <div><b>Protección total</b><span>Cubrimos pisos y muebles, y aspiramos al perforar.</span></div>
+        <div><b>Técnica correcta</b><span>Cobre nuevo, prueba de estanqueidad y vacío con bomba.</span></div>
+        <div><b>Entrega</b><span>Probamos el equipo con vos. Factura y garantía escrita.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="calculadora">
+  <div class="wrap">
+    <div class="c">
+      <h2>¿Cuántas frigorías necesitás?</h2>
+      <p class="sub">Una primera estimación en segundos. En la visita la confirmamos midiendo el ambiente.</p>
+    </div>
+    <div class="calc">
+      <div class="cin">
+        <div class="row"><label for="m2">Superficie <output id="m2o">20 m²</output></label><input type="range" id="m2" min="8" max="80" step="1" value="20"></div>
+        <div class="row"><label for="alt">Altura del techo <output id="alto">2,6 m</output></label><input type="range" id="alt" min="2.4" max="4.5" step="0.1" value="2.6"></div>
+        <div class="row"><label>Sol que recibe</label><div class="seg" id="sol"><button type="button" data-v="40" aria-pressed="false">Poco</button><button type="button" data-v="50" aria-pressed="true">Normal</button><button type="button" data-v="60" aria-pressed="false">Mucho</button></div></div>
+        <div class="row"><label>Personas</label><div class="seg" id="per"><button type="button" data-v="2" aria-pressed="true">1-2</button><button type="button" data-v="4" aria-pressed="false">3-4</button><button type="button" data-v="6" aria-pressed="false">5 o más</button></div></div>
+      </div>
+      <div class="cout">
+        <div><div style="color:#a1a1a6;font-size:15px">Potencia estimada</div><div class="res"><span id="fr">2.600</span><small>frigorías</small></div></div>
+        <div><div style="color:#a1a1a6;font-size:15px">Te recomendamos</div><div class="eq" id="eq"></div></div>
+        <a class="pill w js-calc" href="#visita">Cotizar este equipo</a>
+        <p style="font-size:13px;color:#86868b">Estimación orientativa. Ventanales grandes o ambientes integrados pueden necesitar más potencia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band gray">
+  <div class="wrap">
+    <div class="c"><h2>Por qué CLV.</h2></div>
+    <div class="why">
+      <div><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg><h3>Garantía por escrito</h3><p>Cada instalación lleva garantía de mano de obra, además de la del fabricante.</p></div>
+      <div><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Puntualidad</h3><p>Turnos con franja horaria y aviso antes de llegar. Hasta 3 trabajos por día para cumplir con cada uno.</p></div>
+      <div><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg><h3>Pagás como quieras</h3><p>Cuotas con tarjeta, transferencia, débito, QR o efectivo. Siempre con factura.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="zonas">
+  <div class="wrap">
+    <div class="c"><h2>Dónde trabajamos.</h2><p class="sub">Si tu zona no figura, consultanos.</p></div>
+    <div class="two">
+      <div class="card"><h3>Zona Norte y barrios cerrados</h3><ul id="z1"></ul></div>
+      <div class="card"><h3>Ciudad de Buenos Aires</h3><ul id="z2"></ul></div>
+    </div>
+    <div class="two" style="margin-top:20px">
+      <div class="card"><h3>Mantenimiento programado</h3><p style="color:var(--soft);margin-top:10px">Para casas con varios equipos: limpieza antes del verano, revisión antes del invierno y prioridad de turno ante cualquier falla.</p><a class="more js-wa" href="#visita" style="display:inline-block;margin-top:14px">Consultar plan anual</a></div>
+      <div class="card"><h3>Formas de pago</h3><div class="paylist"><div><b>Tarjeta de crédito</b><span>en cuotas</span></div><div><b>Transferencia</b><span>a la cuenta del negocio</span></div><div><b>Débito y QR</b><span>Mercado Pago</span></div><div style="border:0"><b>Efectivo</b><span>al finalizar</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band gray" id="visita">
+  <div class="wrap">
+    <div class="c"><h2>Hablemos.</h2><p class="sub">Completá los datos y se abre WhatsApp con tu consulta lista. Respondemos en el día.</p></div>
+    <form id="f" novalidate>
+      <label class="fl">Nombre<input id="nombre" autocomplete="name"></label>
+      <label class="fl">Barrio o localidad<input id="zona" placeholder="Ej.: Nordelta"></label>
+      <label class="fl">Necesito<select id="servicio"><option>Comprar equipo + instalación</option><option>Instalación de un equipo que ya tengo</option><option>Pre-instalación en obra</option><option>Limpieza</option><option>Mantenimiento</option><option>Reparación o carga de gas</option><option>Refrigeración</option></select></label>
+      <label class="fl">Propiedad<select id="prop"><option>Casa</option><option>Casa en barrio cerrado o country</option><option>Departamento</option><option>Obra en construcción</option><option>Local u oficina</option><option>Industria</option></select></label>
+      <label class="fl">Cantidad de equipos<select id="cant"><option>1</option><option>2</option><option>3</option><option>4 o más</option></select></label>
+      <label class="fl">Frigorías<select id="frig"><option>No sé, necesito asesoramiento</option><option>Hasta 3.500</option><option>4.500 a 6.000</option><option>Más de 6.000</option></select></label>
+      <label class="fl full">Detalle<textarea id="detalle" placeholder="Ej.: dos equipos en planta alta, unidad exterior en la terraza"></textarea></label>
+      <div class="full c"><button class="pill b" type="submit" style="min-width:240px">Enviar por WhatsApp</button></div>
+      <p class="full" id="msg" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="band" id="preguntas">
+  <div class="wrap">
+    <div class="c"><h2>Preguntas frecuentes.</h2></div>
+    <div class="faq" id="faq"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fcols">
+      <div><b>CLV Climatización</b>Venta, instalación y mantenimiento de aire acondicionado.</div>
+      <div><b>Contacto</b>WhatsApp <span id="telTxt"></span><br>clv.com.ar</div>
+      <div><b>Redes</b>Instagram @clvclimatizacion</div>
+      <div><b>Horario</b>Lunes a sábado<br>CABA y Zona Norte</div>
+    </div>
+    <p>Vista previa: imágenes de muestra. Fotos de ambientes: Shixart1985 (CC BY 2.0) vía Wikimedia Commons. Fotos de equipos ilustrativas. Las marcas mencionadas pertenecen a sus respectivos dueños.</p>
+  </div>
+</footer>
+
+<div class="cart" id="cart" role="region" aria-label="Tu pedido">
+  <div class="sum"><b id="cartN"></b><span id="cartL"></span></div>
+  <button class="x" type="button" id="cartClr">Vaciar</button>
+  <a class="pill b s" id="cartGo" href="#equipos" target="_blank" rel="noopener">Pedir cotización</a>
+</div>
+
+<a class="fab js-wa" href="#visita" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg></a>
+
+<script>
+{
+  // Datos del negocio: reemplazar por el número real (formato internacional, sin + ni espacios).
+  const WA = '5491155555555'; // número de ejemplo
+  const TEL = '11 5555-5555';
+  const INST = 350000; // instalación split hasta 3.500 fg
+  const $ = id => document.getElementById(id);
+  const link = t => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t);
+  const nf = n => n.toLocaleString('es-AR');
+
+  // Catálogo (fotos y modelos de muestra)
+  const prods = [
+    { id: 'samdi', cat: 'split', brand: 'Samsung', t: 'Digital Inverter', img: 'img/equipos/samsung-digital-inverter.jpg', d: 'Frío/calor con compresor inverter: silencioso, rápido y de bajo consumo.', caps: [2600, 3000, 4500, 5500] },
+    { id: 'lgdual', cat: 'split', brand: 'LG', t: 'Dual Inverter', img: 'img/equipos/lg-dual-inverter.jpg', d: 'Alta eficiencia y enfriamiento rápido. Diseño limpio para cualquier ambiente.', caps: [2300, 3000, 4500, 5500] },
+    { id: 'lgart', cat: 'split', brand: 'LG', t: 'Artcool', tag: 'Diseño', img: 'img/equipos/lg-artcool.jpg', d: 'Frente negro espejado. Para ambientes donde el equipo también decora.', caps: [3000, 4500] },
+    { id: 'dkinv', cat: 'split', brand: 'Daikin', t: 'Split Inverter', img: 'img/equipos/daikin-inverter.jpg', d: 'Tecnología japonesa, muy silencioso y confiable a largo plazo.', caps: [2600, 3000, 4500] },
+    { id: 'bghinv', cat: 'split', brand: 'BGH', t: 'Silent Air Inverter', img: 'img/equipos/bgh-inverter.jpg', d: 'Fabricado en Argentina, con repuestos y service en todo el país.', caps: [2300, 3000, 4500, 5500] },
+    { id: 'midinv', cat: 'split', brand: 'Midea', t: 'Split Inverter', img: 'img/equipos/midea-inverter.jpg', d: 'Excelente relación precio-calidad, con bajo consumo.', caps: [2300, 3000, 4500] },
+    { id: 'pt', cat: 'com', brand: 'Comercial', t: 'Piso-techo', img: 'img/equipos/piso-techo.jpg', d: 'Para locales, oficinas y ambientes amplios. Gran potencia y aire parejo.', caps: [9000, 15000, 18000] },
+    { id: 'cas', cat: 'com', brand: 'Comercial', t: 'Cassette', img: 'img/equipos/cassette.jpg', d: 'Embutido en el cielorraso, reparte el aire en cuatro direcciones.', caps: [9000, 15000] }
+  ];
+  let fcat = 'all';
+  const sel = {}, qty = {};
+  let cart = {};
+  try { cart = JSON.parse(localStorage.getItem('clv-pedido-v2') || '{}'); } catch (_) {}
+  const priceTxt = c => c <= 3500 ? `<b>Instalación incluida: $${nf(INST)}</b>+ precio del equipo, a cotizar` : `<b>Equipo + instalación a cotizar</b>Te pasamos el precio cerrado en el día`;
+  const draw = () => {
+    $('tiles').innerHTML = prods.filter(p => fcat === 'all' || p.cat === fcat).map(p => {
+      const c = sel[p.id] ?? p.caps[0];
+      return `<article class="tile"><div class="ph">${p.tag ? `<span class="tag">${p.tag}</span>` : ''}<img src="${p.img}" alt="${p.brand} ${p.t}" loading="lazy"></div><div class="tx"><div class="brand">${p.brand}</div><h3>${p.t}</h3><p>${p.d}</p><div class="caps" role="group" aria-label="Frigorías">${p.caps.map(k => `<button type="button" data-p="${p.id}" data-c="${k}" aria-pressed="${k === c}">${nf(k)} fg</button>`).join('')}</div><div class="pr">${priceTxt(c)}</div><div class="act"><div class="qty"><button type="button" data-q="-1" data-p="${p.id}" aria-label="Menos">−</button><output>${qty[p.id] || 1}</output><button type="button" data-q="1" data-p="${p.id}" aria-label="Más">+</button></div><button class="pill b s" type="button" data-add="${p.id}">Agregar al pedido</button></div></div></article>`;
+    }).join('');
+  };
+  const drawCart = () => {
+    const keys = Object.keys(cart).filter(k => cart[k] > 0);
+    const n = keys.reduce((a, k) => a + cart[k], 0);
+    const name = k => { const [id, c] = k.split('|'); const p = prods.find(x => x.id === id); return p ? `${p.brand} ${p.t} ${nf(+c)} fg` : k; };
+    $('cart').classList.toggle('on', n > 0);
+    $('cartN').textContent = n + (n === 1 ? ' equipo en tu pedido' : ' equipos en tu pedido');
+    $('cartL').textContent = keys.map(k => cart[k] + ' × ' + name(k)).join(' · ');
+    $('cartGo').href = link('Hola, quiero cotizar estos equipos llave en mano (equipo + instalación):\n' + keys.map(k => '• ' + cart[k] + ' × ' + name(k)).join('\n') + '\nZona: ');
+    try { localStorage.setItem('clv-pedido-v2', JSON.stringify(cart)); } catch (_) {}
+  };
+  $('tiles').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const id = b.dataset.p || b.dataset.add;
+    if (b.dataset.c) { sel[id] = +b.dataset.c; draw(); }
+    else if (b.dataset.q) { qty[id] = Math.max(1, Math.min(9, (qty[id] || 1) + +b.dataset.q)); b.parentNode.querySelector('output').textContent = qty[id]; }
+    else if (b.dataset.add) {
+      const p = prods.find(x => x.id === id), k = id + '|' + (sel[id] ?? p.caps[0]);
+      cart[k] = Math.min(20, (cart[k] || 0) + (qty[id] || 1));
+      b.textContent = 'Agregado ✓'; setTimeout(() => { b.textContent = 'Agregar al pedido'; }, 1400);
+      drawCart();
+    }
+  });
+  $('cartClr').addEventListener('click', () => { cart = {}; drawCart(); });
+  $('filt').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    fcat = b.dataset.f;
+    $('filt').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    draw();
+  });
+  // Menú móvil
+  const mb = $('menuBtn'), mn = $('mnav');
+  mb.addEventListener('click', () => { const o = mb.getAttribute('aria-expanded') !== 'true'; mb.setAttribute('aria-expanded', o); mn.classList.toggle('open', o); });
+  mn.addEventListener('click', e => { if (e.target.closest('a')) { mb.setAttribute('aria-expanded', false); mn.classList.remove('open'); } });
+  draw(); drawCart();
+
+  const z = {
+    z1: ['Nordelta', 'Tigre', 'Benavídez', 'San Isidro', 'Vicente López', 'San Fernando', 'Escobar', 'Pilar'],
+    z2: ['Belgrano', 'Núñez', 'Palermo', 'Colegiales', 'Villa Urquiza', 'Saavedra', 'Recoleta']
+  };
+  for (const k in z) $(k).innerHTML = z[k].map(x => `<li>${x}</li>`).join('');
+
+  const faq = [
+    ['¿Qué significa llave en mano?', 'Que te ocupás solo de elegir. Nosotros conseguimos el equipo, lo llevamos a tu casa, lo instalamos y lo dejamos funcionando, con un único presupuesto.'],
+    ['¿Qué incluye la instalación de $350.000?', 'Equipos de hasta 3.500 frigorías, con materiales incluidos y hasta 3 metros de cañería, como indica la garantía del fabricante. Los metros adicionales, los trabajos en altura y los viáticos se presupuestan aparte.'],
+    ['¿También instalan un equipo que ya compré?', 'Sí. Instalamos equipos de cualquier marca.'],
+    ['¿Trabajan en barrios cerrados y countries?', 'Sí. Coordinamos el ingreso con la guardia o la administración y respetamos los horarios y reglamentos de cada barrio.'],
+    ['¿Cada cuánto conviene limpiar el equipo?', 'Una vez por año, idealmente antes del verano. Un equipo limpio enfría mejor, gasta menos luz y dura más.'],
+    ['¿Puedo pagar en cuotas?', 'Sí, con tarjeta de crédito por link de pago o posnet. También aceptamos transferencia, débito, QR y efectivo. Siempre con factura.']
+  ];
+  $('faq').innerHTML = faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+  document.querySelectorAll('.js-wa').forEach(a => { a.href = link('Hola, quiero hacer una consulta.'); a.target = '_blank'; a.rel = 'noopener'; });
+  $('telTxt').textContent = TEL;
+
+  // Calculadora
+  const sizes = [[2300, 'Split de 2.300 frigorías'], [3000, 'Split de 3.000 frigorías'], [3500, 'Split de 3.500 frigorías'], [4500, 'Split de 4.500 frigorías'], [5500, 'Split de 5.500 frigorías'], [6000, 'Split de 6.000 frigorías'], [9000, 'Piso-techo o cassette de 9.000 frigorías'], [Infinity, 'Más de un equipo: lo vemos en la visita']];
+  const val = id => +document.querySelector(`#${id} [aria-pressed=true]`).dataset.v;
+  const calc = () => {
+    const m2 = +$('m2').value, h = +$('alt').value, hs = h.toFixed(1).replace('.', ',');
+    $('m2o').textContent = m2 + ' m²'; $('alto').textContent = hs + ' m';
+    const f = Math.round((m2 * h * val('sol') + Math.max(0, val('per') - 2) * 150) / 50) * 50;
+    const s = sizes.find(([c]) => c >= f);
+    $('fr').textContent = nf(f); $('eq').textContent = s[1];
+    const a = document.querySelector('.js-calc');
+    a.href = link(`Hola, usé la calculadora: ambiente de ${m2} m², techo de ${hs} m. Estimación: ${nf(f)} frigorías (${s[1]}). Quiero cotizar equipo + instalación.`);
+    a.target = '_blank'; a.rel = 'noopener';
+  };
+  for (const g of ['sol', 'per']) $(g).addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    $(g).querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); calc();
+  });
+  $('m2').addEventListener('input', calc); $('alt').addEventListener('input', calc); calc();
+
+  $('f').addEventListener('submit', e => {
+    e.preventDefault();
+    if (!$('nombre').value.trim()) { $('msg').textContent = 'Poné tu nombre para poder responderte.'; $('nombre').focus(); return; }
+    const t = ['Hola, quiero hacer una consulta.', 'Nombre: ' + $('nombre').value.trim(), 'Zona: ' + ($('zona').value.trim() || 'sin indicar'), 'Necesito: ' + $('servicio').value, 'Propiedad: ' + $('prop').value, 'Equipos: ' + $('cant').value, 'Frigorías: ' + $('frig').value, $('detalle').value.trim() ? 'Detalle: ' + $('detalle').value.trim() : ''].filter(Boolean).join('\n');
+    const a = document.createElement('a');
+    a.href = link(t); a.target = '_blank'; a.rel = 'noopener'; a.className = 'pill b'; a.textContent = 'Abrir WhatsApp';
+    $('msg').replaceChildren('Listo. Tocá para enviar tu consulta:', document.createElement('br'), a);
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
